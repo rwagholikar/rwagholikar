@@ -2,7 +2,7 @@
 <div align="center">
 
 # Ruturaj Wagholikar
-### Automation & Robotics Engineer | Embedded Systems & Computer Vision Enthusiast
+### Automation & Robotics Engineer | Robotics & Computer Vision Enthusiast
 
 <!-- Typing Animation -->
 <a href="https://github.com/rwagholikar">
